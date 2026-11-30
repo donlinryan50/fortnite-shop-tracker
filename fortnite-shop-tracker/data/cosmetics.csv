@@ -196,6 +196,9 @@ Backpack_CatSpace,Galactic Powerpack,backpack,rare,,Interstellar Aerial,5,1,2024
 Backpack_CattleJar,Peelverine Plush,backpack,marvel,MARVEL SERIES,Meowtooth,5,4,2024-08-17T06:38:59Z
 Backpack_CatTree_Drum,The Woodworker,backpack,rare,,,,,2025-05-22T01:55:14Z
 Backpack_CavalryAlt,Saint's Legacy,backpack,rare,,Saint Academy,3,4,2022-10-18T23:49:57Z
+Backpack_CedarHaze,Power of Love Portal,backpack,rare,,Scott Pilgrim,7,5,2026-11-24T18:00:21Z
+Backpack_CedarHazeWreck,Scott's 1-UP!,backpack,rare,,Scott Pilgrim,7,5,2026-11-24T18:00:21Z
+Backpack_CedarHaze_Bass,Scott's Bass,backpack,rare,,Scott Pilgrim,7,5,2026-11-24T18:00:21Z
 Backpack_CeleryStitch,Roasted Meat,backpack,rare,,One Piece,7,5,2026-11-01T05:00:00Z
 Backpack_CeleryStitchCud,Luffy's Straw Hat,backpack,rare,,One Piece,7,5,2026-11-01T05:00:00Z
 Backpack_CeleryStitch_Guitar,Straw Hat Guitar,backpack,rare,,One Piece,7,5,2026-11-01T05:00:00Z
@@ -652,6 +655,8 @@ Backpack_HeadHunterStarFNCS,Champion's Rucksack,backpack,uncommon,,FNCS,4,3,2023
 Backpack_Headset,Oni's Curse,backpack,icon,Icon Series,SypherPK,3,4,2022-09-18T10:05:15Z
 Backpack_HealedScar,Hajime's Kasa,backpack,rare,,Tough Tanuki,6,1,2025-01-14T09:36:24Z
 Backpack_HealingCrystal,Blossom Pod,backpack,rare,,The Century Garden,6,4,2025-06-18T09:06:01Z
+Backpack_HeaterVilla,Subspace Suitcase,backpack,rare,,Scott Pilgrim,7,5,2026-11-24T18:00:21Z
+Backpack_HeaterVilla_DrumStick,Ramona's Drumsticks,backpack,rare,,Scott Pilgrim,7,5,2026-11-24T18:00:21Z
 Backpack_HeavenSip,Sprite Plushie,backpack,rare,,,6,5,2025-10-09T08:45:50Z
 Backpack_HeavyCrown_Bass,Shamisen Electric,backpack,rare,,,,,2025-05-22T01:55:14Z
 Backpack_HeavyPastry,The Evil Dozen,backpack,rare,,,7,3,2026-07-30T13:11:09Z
@@ -931,6 +936,7 @@ Backpack_MutedMaroon,Red Wings,backpack,rare,,High Stakes Nitemares,6,5,2025-10-
 Backpack_MutedSheath,Officebound Pack,backpack,rare,CREW SERIES,Stationery Samurai,6,2,2025-04-22T15:52:48Z
 Backpack_MuteRibbon,Nibbler,backpack,epic,,Futurama,4,3,2023-07-26T08:00:00Z
 Backpack_MysticFang,Nightshade Potion,backpack,rare,,High Stakes Nitemares,6,5,2025-10-09T08:45:50Z
+Backpack_MythCheeseReward,Solid Gold Roasted Meat,backpack,rare,,One Piece,7,5,2026-11-28T13:30:13Z
 Backpack_NanaEternal,NaNa Phantom,backpack,rare,,Peeltergeist,6,5,2025-10-09T08:45:50Z
 Backpack_NanaEternal_Guitar,Bone-Nana Baster,backpack,rare,,Peeltergeist,6,5,2025-10-09T08:45:50Z
 Backpack_Nana_Guitar,Nanner Jammer,backpack,rare,,,,,2025-05-22T01:55:14Z
@@ -1535,6 +1541,7 @@ Backpack_ToothGreek,Liv's Eye,backpack,rare,,Liv Morgan,7,2,2026-04-16T19:01:22Z
 Backpack_TopBend_Bass,Highwire,backpack,rare,,,,,2025-05-22T01:55:14Z
 Backpack_TopicProud,Peak Pack,backpack,gaminglegends,Gaming Legends Series,PEAK,7,2,2026-03-22T00:00:00Z
 Backpack_TotalFlock,Raiden's Amulet,backpack,gaminglegends,Gaming Legends Series,Klassic Kombat,6,2,2025-03-27T15:08:18Z
+Backpack_ToteYurt,Bounty in Boots,backpack,rare,,Puss in Boots,7,5,2026-11-25T14:00:36Z
 Backpack_TouchToken,Haunted Goldy Lock,backpack,rare,,,7,3,2026-07-30T13:11:09Z
 Backpack_ToughPack,Adventurer Stitch,backpack,rare,,Packed For Adventure,6,4,2025-06-07T19:01:48Z
 Backpack_ToxicStorm,Containment Chamber,backpack,rare,,Nuclear Fusion,6,2,2025-03-25T17:24:52Z
@@ -2362,7 +2369,7 @@ BID_610_ElasticHologram,Holo-Back,backpack,rare,,Boundless,2,4,2020-09-10T08:11:
 BID_611_KevinCouture,Floating Island,backpack,epic,,Glyph Echo,2,8,2021-09-28T08:28:21Z
 BID_612_CloakedAssassin_K7415,The Cubist,backpack,epic,CREW SERIES,Glyph Aura,2,8,2021-11-23T18:11:55Z
 BID_613_MythFemale,Steelfeather Shield,backpack,epic,,Courageous Era,2,4,2020-09-23T08:28:55Z
-BID_614_Myth,Vanquisher's Oath,backpack,epic,,Courageous Era,2,4,2020-09-23T08:28:55Z
+bid_614_myth,Vanquisher's Oath,backpack,epic,,Courageous Era,2,4,2020-09-23T08:28:55Z
 BID_615_Backspin_KA0K2,Sword of the Daywalker,backpack,marvel,MARVEL SERIES,Blade,2,4,2020-09-25T00:00:00Z
 BID_616_Cavalry,Slayer's Saddlebag,backpack,rare,,Night Hunter,2,4,2020-09-23T08:28:55Z
 BID_617_StreetFashionGarnet,Trendsetter,backpack,uncommon,,City Center,2,4,2020-09-23T08:28:55Z
@@ -2881,6 +2888,7 @@ Character_BaskIsle,Velma Dinkley,outfit,epic,,Mystery Inc.,6,5,2025-10-09T08:45:
 Character_BatterBoi,Doughberman,outfit,epic,,Pure Bread,6,1,2024-12-18T12:19:13Z
 Character_BattleHound_Fierce,Battle Tiger,outfit,epic,,Jungle Warrior,6,2,2025-04-08T08:41:18Z
 Character_BeaverStage,Agamemnon,outfit,uncommon,,The Odyssey,7,3,2026-07-16T13:00:54Z
+Character_BeepPrime,Yuri,outfit,gaminglegends,Gaming Legends Series,Doki Doki Literature Club!,7,5,2026-11-28T00:00:00Z
 Character_BeetTread,Stormtrooper Samurai,outfit,starwars,Star Wars Series,Star Wars Samurai,6,1,2024-12-25T00:00:00Z
 Character_BengalBasher_NPC,NPC,outfit,common,,,,,2023-12-04T16:12:17Z
 Character_BengalBasher_Suit,Oscar,outfit,epic,,Big Cat Brawler,5,1,2023-12-04T16:12:17Z
@@ -2998,6 +3006,7 @@ Character_CataclysmTower,Saff,outfit,epic,,Golden Gamer,6,2,2025-03-11T08:32:47Z
 Character_CatSpace,Trailblazer Lynx,outfit,rare,,Interstellar Aerial,5,1,2024-02-08T07:29:35Z
 Character_CattleJar,Meowtooth,outfit,marvel,MARVEL SERIES,Meowtooth,5,4,2024-09-05T14:25:10Z
 Character_CavalryAlt,Vivica Saint,outfit,rare,,Saint Academy,3,4,2022-10-18T23:49:57Z
+Character_CedarHaze,Scott Pilgrim,outfit,epic,,Scott Pilgrim,7,5,2026-11-24T18:00:21Z
 Character_CeleryStitch,Monkey D. Luffy,outfit,epic,,One Piece,7,5,2026-11-01T05:00:00Z
 Character_CephaloChef,Pi,outfit,epic,,Tako Time,6,5,2025-08-26T08:18:15Z
 Character_CeremonialGuard_Fencer,Nisha,outfit,epic,,En Garde,5,1,2023-12-04T16:12:17Z
@@ -3221,6 +3230,7 @@ Character_FareSpore,deadmau5,outfit,icon,Icon Series,deadmau5,6,4,2025-08-05T04:
 Character_FashionFeline,Meg,outfit,epic,,Meowscles of a Boxer,6,5,2025-10-02T12:10:53Z
 Character_FastCheetah,The Giant Chicken,outfit,epic,,Family Guy,5,1,2024-01-27T00:00:00Z
 Character_FastRabbit,Dueling Dragons Jackie,outfit,epic,,,7,2,2026-04-16T08:20:44Z
+Character_FatalBlow,Gilded Charlotte-Sensei,outfit,epic,GOLDEN SERIES,Charlotte-Sensei,7,5,2026-11-26T15:45:17Z
 Character_FaunaPike,Roxas,outfit,gaminglegends,Gaming Legends Series,Kingdom Hearts,7,4,2026-09-17T08:00:00Z
 Character_FauxVenom,Designer Tsuki,outfit,rare,,Kata Tech,4,3,2023-06-12T21:47:52Z
 Character_FearCatch,Sam Manson,outfit,epic,,Danny Phantom,7,1,2025-12-06T00:00:00Z
@@ -3261,7 +3271,7 @@ Character_FlakeSlide,Pingwin,outfit,epic,,Pingwin's Last Resort,7,1,2025-12-11T1
 Character_FlameBride,The Widow,outfit,epic,,Bride of Ashes,6,2,2025-04-22T15:52:48Z
 Character_FlamingoCountry,Tex Flamingo,outfit,rare,,Feathered West,5,1,2024-01-23T13:34:48Z
 Character_FlavorStock,Ben Grimm,outfit,marvel,MARVEL SERIES,Fantastic Four: First Steps,6,4,2025-07-22T19:09:15Z
-Character_FledGravel,Solid Gold Miku,outfit,epic,,Hatsune Miku,7,5,2026-11-15T13:30:42Z
+Character_FledGravel,Solid Gold Miku,outfit,epic,GOLDEN SERIES,Hatsune Miku,7,5,2026-11-15T13:30:42Z
 Character_FlickLedge,Hades (Lord of the Dead),outfit,epic,,Disney's Hercules,7,2,2026-03-27T13:00:19Z
 Character_FlintTwirl,Hoshimachi Suisei,outfit,icon,Icon Series,Hoshimachi Suisei,7,1,2026-03-12T09:00:38Z
 Character_FlipperBalm,Buggy,outfit,epic,,One Piece,7,5,2026-11-01T23:10:43Z
@@ -3408,6 +3418,7 @@ Character_HeadhunterStarFNCS,FNCS Renegade,outfit,uncommon,,FNCS,4,3,2023-07-29T
 Character_Headset,SypherPK,outfit,icon,Icon Series,SypherPK,3,4,2022-09-18T10:05:15Z
 Character_HealedScar,Hajime,outfit,epic,,Tough Tanuki,6,1,2025-01-14T09:36:24Z
 Character_HealingCrystal,Anthea,outfit,epic,,The Century Garden,6,4,2025-06-18T09:06:01Z
+Character_HeaterVilla,Ramona Flowers,outfit,epic,,Scott Pilgrim,7,5,2026-11-24T18:00:21Z
 Character_HeavyRoar,Slim Shady,outfit,icon,Icon Series,Eminem,4,OG,2023-11-28T15:26:41Z
 Character_HedgeSprig,Hank Hill,outfit,epic,,King of the Hill,6,4,2025-06-12T13:22:27Z
 Character_HeistFNCS,Aces Wild Card,outfit,epic,,FNCS,6,1,2025-01-31T14:25:34Z
@@ -3494,6 +3505,7 @@ Character_Jumpsuit_Mutable,Alias,outfit,epic,,Escape Artists,4,4,2023-08-27T00:0
 Character_Jumpsuit_Scrap_Mutable,Caper,outfit,epic,,Escape Artists,4,4,2023-08-27T00:00:00Z
 Character_JungleBoss_NPC,TBD,outfit,epic,,,,,2023-06-12T21:47:52Z
 Character_JuniperBurlap,Captain X,outfit,epic,,"Finders, Keepers",7,5,2026-11-01T23:10:43Z
+Character_JuniperBurlapGold,Solid Gold Captain X,outfit,epic,GOLDEN SERIES,"Finders, Keepers",7,5,2026-11-28T13:30:13Z
 Character_KartRocket,Redline Racer,outfit,epic,,RPM Overdrive,6,5,2025-08-07T09:33:19Z
 Character_KelpLinenCalcium,Juice WRLD,outfit,icon,Icon Series,Juice WRLD,2,Remix,2024-11-21T09:24:27Z
 Character_KelpLinenMagnesium,Slayer Juice WRLD,outfit,icon,Icon Series,Juice WRLD,2,Remix,2024-11-26T06:49:08Z
@@ -3550,7 +3562,7 @@ Character_LiverRomaine,Cleveland Brown,outfit,epic,,Family Guy,6,4,2025-06-12T13
 Character_LoanFloat,Rumi (HUNTR/X),outfit,icon,Icon Series,KPop Demon Hunters,6,5,2025-10-02T08:00:00Z
 Character_LocalTalent_Daisy,Heatwave PJ,outfit,epic,,Radio Runner,7,3,2026-06-06T03:03:15Z
 Character_LocalZilla,Thunder,outfit,epic,,Street Rep,4,2,2023-03-12T08:46:29Z
-Character_LocketSnug,PIRATE D. SPEEDY,outfit,icon,Icon Series,IShowSpeed,7,5,2026-11-13T14:01:03Z
+Character_LocketSnug,PIRATE SPEEDY,outfit,icon,Icon Series,IShowSpeed,7,5,2026-11-13T14:01:03Z
 Character_LoneDice,Ryker,outfit,epic,,18K,6,2,2025-03-11T08:32:47Z
 Character_LoomRise,Usopp,outfit,epic,,One Piece,7,5,2026-11-01T05:00:00Z
 Character_Looper,Endless Ned,outfit,rare,,Ned the Eternal,4,1,2023-02-14T10:24:42Z
@@ -3601,6 +3613,7 @@ Character_MetroPunk,Snowcarver,outfit,epic,,Winter Warrior,6,3,2025-05-02T13:15:
 Character_MezzoAce,Tactical Tek,outfit,epic,,,6,2,2025-03-25T17:24:52Z
 Character_MicroLeaf,Tom Lizard,outfit,epic,,Hoppers,7,1,2026-03-06T00:00:00Z
 Character_MiddleSock,Iron Spider,outfit,marvel,MARVEL SERIES,Iron Spider,5,4,2024-08-22T14:07:51Z
+Character_MileAhoy,Sayori,outfit,gaminglegends,Gaming Legends Series,Doki Doki Literature Club!,7,5,2026-11-28T00:00:00Z
 Character_MilitaryFashion_Brigade,Gilded Verge,outfit,epic,,Golden Tactical,6,2,2025-03-11T08:32:47Z
 Character_MillionaireCowgirl,Gunslinger Calamity,outfit,epic,,Gilded Elites,5,1,2023-12-07T17:39:21Z
 Character_MillionaireGem,Lustrous Luxe,outfit,epic,,Gilded Elites,5,1,2023-12-07T17:39:21Z
@@ -3785,6 +3798,7 @@ Character_PlantStand,Korra,outfit,epic,,Avatar,5,2,2024-03-08T13:32:49Z
 Character_PlasticFork,Kirk Hammett,outfit,icon,Icon Series,Metallica,5,3,2024-06-15T20:50:31Z
 Character_PlasticForkSwim,Puppet Master Kirk,outfit,icon,Icon Series,Metallica,5,3,2024-06-13T08:00:00Z
 Character_PlatypusBranch,Apprentice Evie,outfit,starwars,Star Wars Series,Galactic Syndicate,6,3,2025-05-02T13:15:59Z
+Character_PlayfulAero,Monika,outfit,gaminglegends,Gaming Legends Series,Doki Doki Literature Club!,7,5,2026-11-28T00:00:00Z
 Character_PlotTwist,Anakin Skywalker,outfit,starwars,Star Wars Series,The Prequel Trilogy,4,2,2023-05-02T08:00:00Z
 Character_PlumedStare,Corvida,outfit,epic,,Shadow Dancer,6,1,2025-01-31T14:25:34Z
 Character_PocketBobble,Class President Nemia,outfit,epic,,Demonically Social,7,5,2026-11-01T23:10:43Z
@@ -3941,7 +3955,7 @@ Character_RoyalWonk,Wonkee,outfit,epic,,Wonkeeland,7,1,2025-11-29T19:00:00Z
 Character_RubySnapper,Rick Prime,outfit,epic,,The Real Deal,7,1,2026-03-05T15:29:53Z
 Character_RubyWardenFNCS,FNCS Teal Knight,outfit,epic,,FNCS,7,4,2026-10-01T18:37:28Z
 Character_Ruins,Undying Sorrow,outfit,rare,,Restless Dead,3,4,2022-10-04T09:01:34Z
-Character_RumbaShowy,Solid Gold Lil Uzi Vert,outfit,epic,,Lil Uzi Vert,7,5,2026-11-08T13:30:02Z
+Character_RumbaShowy,Solid Gold Lil Uzi Vert,outfit,epic,GOLDEN SERIES,Lil Uzi Vert,7,5,2026-11-08T13:30:02Z
 Character_RumbleBeat_Beach,"Thor, the Terrible",outfit,epic,,God of Storms,7,2,2026-04-16T08:20:44Z
 Character_RushRustle,Renegade Rebel,outfit,epic,,Return of the Renegade,6,1,2024-12-01T03:58:22Z
 Character_RustedBlade,Oxide,outfit,epic,,Storm Scavenger,7,4,2026-09-03T15:24:18Z
@@ -4005,6 +4019,7 @@ Character_ShortRack,2-Ball,outfit,epic,,Racked Up,6,5,2025-08-07T09:33:19Z
 Character_ShovelCrop,Yoruichi Shihoin,outfit,epic,,BLEACH: TYBW,7,3,2026-08-06T13:00:41Z
 Character_ShrimpStroll,Edward Scissorhands,outfit,epic,,Edward Scissorhands,5,4,2024-10-12T09:36:13Z
 Character_ShyTurkey,Huggy Wuggy,outfit,gaminglegends,Gaming Legends Series,Let's Play,6,5,2025-10-10T14:25:13Z
+Character_SideSwipe,Gilded Buccaneer Jones,outfit,epic,GOLDEN SERIES,Jones on the Hunt,7,5,2026-11-26T15:45:17Z
 Character_Silencer,Joni the Red,outfit,epic,CREW SERIES,Let's Hunt Vampires,3,4,2022-11-28T14:59:18Z
 Character_SilentNovel_Vane,Homer Simpson,outfit,epic,,The Simpsons,6,6,2025-11-02T20:05:32Z
 Character_SilentTempo,Era,outfit,legendary,,Ancestral Era,4,3,2023-06-12T21:47:52Z
@@ -4057,12 +4072,14 @@ Character_SnowyCoast,Kickoff Yeddy,outfit,epic,,,7,3,2026-07-16T08:32:04Z
 Character_SnowyPeas,Chilly,outfit,epic,,Chilly the Snowguy,7,1,2025-12-18T10:38:26Z
 Character_SoapPocket,Scorpion (MK3),outfit,gaminglegends,Gaming Legends Series,Klassic Kombat,6,2,2025-03-27T15:08:18Z
 Character_SodaMug,Jubilee,outfit,marvel,MARVEL SERIES,X-Men,5,3,2024-08-10T00:00:00Z
+Character_SoftCrease,Gilded Hunter Hope,outfit,epic,GOLDEN SERIES,Treasure Hunter Hope,7,5,2026-11-26T15:45:17Z
 Character_SoilBlend_Haunt,Mysterio,outfit,marvel,MARVEL SERIES,Mysterio,5,4,2024-08-17T06:38:59Z
 Character_SolarDusk,Beach Beast Lucien,outfit,epic,,High Stakes Summer,7,3,2026-06-25T12:03:20Z
 Character_SolarTheory,Philip J. Fry,outfit,epic,,Futurama,4,3,2023-07-26T08:00:00Z
 Character_SolidMist,Mask Maker Daigo,outfit,epic,,Thousand Faces,6,4,2025-06-07T19:01:48Z
 Character_SolidMist_Boss,TBD,outfit,epic,,,,,2025-06-07T19:01:48Z
 Character_SoloSnooze,Wonder Onesie,outfit,epic,,Snooze'n Slay,7,1,2025-12-11T16:07:07Z
+Character_SolveBade,Natsuki,outfit,gaminglegends,Gaming Legends Series,Doki Doki Literature Club!,7,5,2026-11-28T00:00:00Z
 Character_SolveSolid,Kliff,outfit,gaminglegends,Gaming Legends Series,Kliff the Greymane,7,2,2026-03-19T06:29:28Z
 Character_SonnetSpirit,Ice King,outfit,epic,,Adventure Time,7,1,2026-01-16T00:00:00Z
 Character_SoupGoal,Agony,outfit,marvel,MARVEL SERIES,Symbiotes,5,4,2024-10-12T06:22:57Z
@@ -4084,7 +4101,7 @@ Character_SpeedDialBattle,The Weeknd Combat,outfit,icon,Icon Series,The Weeknd,5
 Character_SpeedKidd,Matius,outfit,rare,,Rocket Racing,5,2,2024-01-23T13:34:48Z
 Character_SpeedyPeas_Sprig,Peabody,outfit,epic,,Pea Bois,5,3,2024-05-24T08:11:50Z
 Character_SphericalDefense,Jing,outfit,epic,CREW SERIES,Operatic Vengeance,5,3,2024-05-24T08:11:50Z
-Character_SpillStrike,Solid Gold Rugahand,outfit,epic,,A$AP Rocky,7,5,2026-11-01T23:10:43Z
+Character_SpillStrike,Solid Gold Rugahand,outfit,epic,GOLDEN SERIES,A$AP Rocky,7,5,2026-11-01T23:10:43Z
 Character_SpireTend,Sora,outfit,gaminglegends,Gaming Legends Series,Kingdom Hearts,7,4,2026-09-17T08:00:00Z
 Character_SplishSplash,Bathany,outfit,epic,,A Clean Shot,6,5,2025-08-07T09:33:19Z
 Character_SplitDiamond,Mikasa Ackermann,outfit,epic,,Special Operations Squad,4,2,2023-04-11T08:00:00Z
@@ -4245,6 +4262,7 @@ Character_TonicMailYam,Rocky Rugahand,outfit,icon,Icon Series,A$AP Rocky,7,5,202
 Character_ToothGreek,Liv Morgan,outfit,epic,,Liv Morgan,7,2,2026-04-16T19:01:22Z
 Character_TopicProud,PEAK Scout,outfit,gaminglegends,Gaming Legends Series,PEAK,7,2,2026-03-22T00:00:00Z
 Character_TotalFlock,Raiden (MK3),outfit,gaminglegends,Gaming Legends Series,Klassic Kombat,6,2,2025-03-27T15:08:18Z
+Character_ToteYurt,Death (Puss in Boots),outfit,epic,,Puss in Boots,7,5,2026-11-25T14:00:36Z
 Character_ToughPack,Ruck,outfit,epic,,Packed For Adventure,6,4,2025-06-07T19:01:48Z
 Character_ToxicStorm,Toxic Fusion,outfit,epic,,Nuclear Fusion,6,2,2025-03-25T17:24:52Z
 Character_ToyMonkeyOrca,GHOST Monks,outfit,epic,,Sock 'em,6,2,2025-04-22T15:52:48Z
@@ -4364,7 +4382,7 @@ Character_WordUnity,Gwen Tennyson,outfit,epic,,Ben 10,7,2,2026-04-23T13:00:57Z
 Character_WormChalk,Mahito,outfit,epic,,Jujutsu Kaisen,6,1,2025-02-08T00:00:00Z
 Character_WrenchPeel,Plantina,outfit,epic,,NaNa Garage,6,6,2025-11-02T20:05:32Z
 Character_YamPowder,Reno Ichikawa,outfit,epic,,Kaiju No. 8,6,1,2025-01-25T00:00:00Z
-Character_YarnPuzzling,Solid Gold Kasane Teto,outfit,epic,,Teto's Here!,7,5,2026-11-22T13:30:46Z
+Character_YarnPuzzling,Solid Gold Kasane Teto,outfit,epic,GOLDEN SERIES,Teto's Here!,7,5,2026-11-22T13:30:46Z
 Character_YogaPatio,Trunks,outfit,epic,,Dragon Ball,5,3,2024-08-10T00:00:00Z
 Character_YokeQuick,Vincent Vega,outfit,epic,,Wallace Organization,7,1,2025-12-31T00:00:00Z
 Character_YuzuCrank,Ares (TRON),outfit,epic,,TRON: Ares,6,5,2025-10-06T16:26:08Z
@@ -5923,6 +5941,7 @@ Companion_IcyScarf,Globey,sidekick,uncommon,,Snowbrawler,7,1,2025-12-11T16:07:07
 Companion_KnaveGourd,Jack-O'-Cat,sidekick,uncommon,,Nitemare Cat,7,4,2026-10-15T11:24:13Z
 Companion_LavaRex,Magnus,sidekick,uncommon,,,7,5,2026-11-01T23:10:43Z
 Companion_ListDizzy,Morgana (P5R),sidekick,gaminglegends,Gaming Legends Series,Persona 5 Royal,7,4,2026-09-25T13:00:42Z
+Companion_MarlinYeast,Puss in Boots,sidekick,uncommon,,Puss in Boots,7,5,2026-11-25T14:00:36Z
 Companion_MinkCalico,Aisha,sidekick,uncommon,,Neopets: Aisha Edition,,,2026-06-29T13:01:06Z
 Companion_MummyPast,Super Meat Boy,sidekick,gaminglegends,Gaming Legends Series,Super Meat Boy 3D,7,2,2026-04-01T00:00:00Z
 Companion_MuzzleSwish,Kitsune,sidekick,uncommon,,Fox Clan,7,1,2025-12-18T10:38:26Z
@@ -6344,6 +6363,7 @@ EID_BootsAndCats,Boots 'n' Cats,emote,rare,,,2,6,2021-03-17T11:14:28Z
 EID_BottleCapChallenge,Cap Kick,emote,uncommon,,,2,1,2020-01-15T09:35:51Z
 EID_BountyPond,Popcorn Tears,emote,icon,Icon Series,KPop Demon Hunters,7,1,2026-02-05T15:01:36Z
 EID_Bouquet,Bloomin' Bouquet,emote,uncommon,,,2,5,2021-02-02T09:18:54Z
+EID_BrainFlame,SHE DID IT AGAIN,emote,icon,Icon Series,,7,5,2026-11-25T00:00:00Z
 EID_BrakePedal,Zargnut Invisibility,emote,marvel,MARVEL SERIES,Guardians Of The Galaxy,5,2,2024-03-26T08:30:33Z
 EID_BrandCreed,Test of Will,emote,uncommon,,One Piece,7,5,2026-11-01T23:10:43Z
 EID_BrawnyBass,Flaky Feast,emote,rare,,Buffer Fish,4,4,2023-08-25T17:49:31Z
@@ -6425,6 +6445,7 @@ EID_CattleJar,Test Your Strength,emote,marvel,MARVEL SERIES,Meowtooth,5,4,2024-0
 EID_CattusRoar,Power Roar,emote,frozen,Frozen Series,Polar Legends,2,1,2019-12-12T09:40:15Z
 EID_Cauldron,Cauldron Chill,emote,uncommon,,,5,4,2024-10-12T06:22:57Z
 EID_CautionTape,No Entry,emote,uncommon,,,6,4,2025-07-29T08:28:45Z
+EID_CedarHaze,Love's Level Up,emote,uncommon,,Scott Pilgrim,7,5,2026-11-24T18:00:21Z
 EID_Celebration,Jubilation,emote,uncommon,,,1,3,2019-11-20T12:49:45Z
 EID_CelebrationDance,Bring it around,emote,icon,Icon Series,Bugha,2,7,2021-07-20T07:27:39Z
 EID_CeleryStitch,Multi-Punches Flex,emote,uncommon,,One Piece,7,5,2026-11-01T05:00:00Z
@@ -8145,6 +8166,7 @@ EID_TonicMailYam,RIOT (Rowdy Pipe'n),emote,icon,Icon Series,A$AP Rocky,7,5,2026-
 EID_TorchSnuffer,Tsssss,emote,rare,,,1,X,2019-11-20T12:49:41Z
 EID_TotalFlock,Conducting Rod Brand,emote,gaminglegends,Gaming Legends Series,Klassic Kombat,6,2,2025-03-27T15:08:18Z
 EID_TotalFlock_Slash,Raiden's Victory,emote,gaminglegends,Gaming Legends Series,Klassic Kombat,6,2,2025-03-27T15:08:18Z
+EID_ToteYurt,Stalking Death,emote,uncommon,,Puss in Boots,7,5,2026-11-25T14:00:36Z
 EID_Touchdown,Spike It,emote,rare,,,1,6,2019-11-20T12:49:41Z
 EID_TouchLine,Unstoppable,emote,icon,Icon Series,,7,2,2026-05-14T14:00:20Z
 EID_TourBus,Ninja Style,emote,icon,Icon Series,Ninja,2,1,2020-01-15T14:58:00Z
@@ -8988,6 +9010,7 @@ Emoticon_CanyonVale,Go Goated,emoji,icon,Icon Series,Go Goated,7,3,2026-06-09T17
 Emoticon_CanyonVale2,Good Gamers,emoji,icon,Icon Series,Go Goated,7,3,2026-06-09T17:00:37Z
 Emoticon_CarbideWeld,Flaming Horns,emoji,uncommon,,Omega Engage,6,4,2025-06-07T19:01:48Z
 Emoticon_CarryMaze,Purge Mask,emoji,uncommon,,The Purge,7,4,2026-10-16T17:53:19Z
+Emoticon_CedarHazeWreck,Scott!,emoji,uncommon,,,7,5,2026-11-24T18:00:21Z
 Emoticon_ChiliAbideFNCS,This is the Way,emoji,uncommon,,The Mandalorian,7,2,2026-05-18T16:00:58Z
 Emoticon_CiderPetal,Club Shield,emoji,icon,Icon Series,David Beckham,7,3,2026-07-16T16:00:35Z
 Emoticon_ClaimReflect,Visor Gleam,emoji,gaminglegends,Gaming Legends Series,Spartan Operations,6,5,2025-08-07T09:33:19Z
@@ -9049,6 +9072,7 @@ Emoticon_LivelySugar,Queens Make Their Luck,emoji,uncommon,,Mercenary Heartbreak
 Emoticon_LoanFloat,Playful Derpy,emoji,uncommon,,KPop Demon Hunters,6,5,2025-10-02T12:10:53Z
 Emoticon_LocalTalent,DJ's Heartbeat,emoji,uncommon,,Radio Runner,7,3,2026-06-06T03:03:15Z
 Emoticon_MarineCarve,Zapped Cat,emoji,uncommon,,Conspiracy Boarder,7,1,2025-11-29T20:57:37Z
+Emoticon_MarlinYeast,Puss in Boots,emoji,uncommon,,Puss in Boots,7,5,2026-11-25T14:00:36Z
 Emoticon_MasakoReign,Sign of the Dragon,emoji,uncommon,,Vermillion Dragon,7,3,2026-06-25T12:03:20Z
 Emoticon_MetricSpoon_T01,1K FC,emoji,uncommon,,,7,2,2026-05-14T10:11:56Z
 Emoticon_MetricSpoon_T02,EL BARRIO,emoji,uncommon,,,7,2,2026-05-14T10:11:56Z
@@ -10012,6 +10036,7 @@ loadingscreen_delilahthw,Plunder in Paradise,loadingscreen,uncommon,,,7,5,2026-1
 loadingscreen_delilahthw2,So Kawaii,loadingscreen,uncommon,,Beary Kawaii,7,5,2026-11-08T13:30:02Z
 loadingscreen_delilahthw3,May Fortune Find You,loadingscreen,uncommon,,Jones on the Hunt,7,5,2026-11-15T13:30:42Z
 loadingscreen_delilahthw4,Oscar's Wraps,loadingscreen,uncommon,,,7,5,2026-11-22T13:30:46Z
+loadingscreen_delilahthw5,Jones and the Straw Hats,loadingscreen,uncommon,,One Piece,7,5,2026-11-28T13:30:13Z
 LoadingScreen_DelMar_S1,Downtown Drifting,loadingscreen,uncommon,,Rocket Racing,5,2,2024-04-09T08:38:56Z
 LoadingScreen_DenimEquipSparks,"Adventure, Remix'd",loadingscreen,uncommon,,,2,Remix,2024-11-21T09:24:27Z
 LoadingScreen_DenimEquip_Stock,Undercover Skye,loadingscreen,uncommon,,Mighty Questie,2,Remix,2024-11-02T17:09:31Z
@@ -11491,6 +11516,8 @@ Pickaxe_CatSpace,Cosmic Snowcarver,pickaxe,uncommon,,Interstellar Aerial,5,1,202
 Pickaxe_CattleJar,Swordfish Saber,pickaxe,marvel,MARVEL SERIES,Meowtooth,5,4,2024-09-05T14:25:10Z
 Pickaxe_CatTree_Drum,The Woodworker,pickaxe,rare,,,,,2025-05-22T01:55:14Z
 Pickaxe_Cavalry_Alt,High Stakes,pickaxe,rare,,Saint Academy,3,4,2022-10-18T23:49:57Z
+Pickaxe_CedarHaze,The Power of Love,pickaxe,rare,,,7,5,2026-11-24T18:00:21Z
+Pickaxe_CedarHaze_Bass,Scott's Bass,pickaxe,rare,,Scott Pilgrim,7,5,2026-11-24T18:00:21Z
 Pickaxe_CeleryStitch,Giant Meat on the Bone,pickaxe,rare,,One Piece,7,5,2026-11-01T05:00:00Z
 Pickaxe_CeleryStitchCud,Gum-Gum Pistol,pickaxe,rare,,One Piece,7,5,2026-11-01T05:00:00Z
 Pickaxe_CeleryStitch_Guitar,Straw Hat Guitar,pickaxe,rare,,One Piece,7,5,2026-11-01T05:00:00Z
@@ -11883,6 +11910,9 @@ Pickaxe_HeadhunterStarFNCS,Star Jet,pickaxe,uncommon,,FNCS,4,3,2023-07-29T05:32:
 Pickaxe_Headset,Sypher's Scimitar,pickaxe,icon,Icon Series,SypherPK,3,4,2022-09-18T10:05:15Z
 Pickaxe_HealedScar,Dark Cloud Katana,pickaxe,rare,,Tough Tanuki,6,1,2025-01-14T09:36:24Z
 Pickaxe_HealingCrystal,Petalpod Punisher,pickaxe,rare,,The Century Garden,6,4,2025-06-18T09:06:01Z
+Pickaxe_HeaterVilla,Large Hammer,pickaxe,rare,,,7,5,2026-11-24T18:00:21Z
+Pickaxe_HeaterVillaMiss,Titanium Baseball Bat,pickaxe,rare,,,7,5,2026-11-24T18:00:21Z
+Pickaxe_HeaterVilla_DrumStick,Ramona's Drumsticks,pickaxe,rare,,Scott Pilgrim,7,5,2026-11-24T18:00:21Z
 Pickaxe_HeavyCrown_Bass,Shamisen Electric,pickaxe,rare,,,,,2025-05-22T01:55:14Z
 Pickaxe_HeavyRoar,Shady Double Saw,pickaxe,icon,Icon Series,Eminem,4,OG,2023-11-28T15:26:41Z
 Pickaxe_HedgeSprig,Sirloin'd Tongs,pickaxe,rare,,King of the Hill,6,4,2025-06-12T13:22:27Z
@@ -13544,6 +13574,7 @@ Pickaxe_ToothGreek,Watch Me Staff,pickaxe,rare,,Liv Morgan,7,2,2026-04-16T19:01:
 Pickaxe_TopBend_Bass,Highwire,pickaxe,rare,,,,,2025-05-22T01:55:14Z
 Pickaxe_TopicProud,Scout's Marshmallow,pickaxe,gaminglegends,Gaming Legends Series,PEAK,7,2,2026-03-22T00:00:00Z
 Pickaxe_TotalFlock,Raiden's Staff,pickaxe,gaminglegends,Gaming Legends Series,Klassic Kombat,6,2,2025-03-27T15:08:18Z
+Pickaxe_ToteYurt,Death's Sickles,pickaxe,rare,,,7,5,2026-11-25T14:00:36Z
 Pickaxe_TouchToken,Haunted Chew Toy,pickaxe,rare,,,7,3,2026-07-30T13:11:09Z
 Pickaxe_ToughPack,Multi-Purpose Blade,pickaxe,rare,,Packed For Adventure,6,4,2025-06-07T19:01:48Z
 Pickaxe_ToxicStorm,Fission Blade,pickaxe,rare,,Nuclear Fusion,6,2,2025-03-25T17:24:52Z
@@ -13885,6 +13916,7 @@ Shoes_MaltBurgerGrab,Stormtrooper Slippies,shoe,starwars,Star Wars Series,The Cl
 Shoes_ManaStride,Grouchy Gato Slippers,shoe,uncommon,,,7,5,2026-11-13T00:00:00Z
 Shoes_MapleBacon,Eggbreakers,shoe,uncommon,,,7,1,2026-02-21T00:00:00Z
 Shoes_MarineTonic,Shiny Slurp Steppers,shoe,uncommon,,,7,1,2026-02-07T00:00:02Z
+Shoes_MarlinYeast,Puss in Slippers,shoe,uncommon,,Puss in Boots,7,5,2026-11-25T14:00:36Z
 Shoes_MarrowHowl,Megalo Stompers,shoe,uncommon,,,7,1,2026-01-10T00:21:38Z
 Shoes_MarshCityAuroch,Nike Cortez 'Soft Pink/Fire Red',shoe,uncommon,,NIKE Shoes,6,5,2025-08-30T02:58:19Z
 Shoes_MarshCityIbex,Air Jordan 4 'Sail/Worn Blue',shoe,uncommon,,Jordan Shoes,6,5,2025-08-30T02:58:19Z
@@ -13958,7 +13990,7 @@ Shoes_RugbyTrunkCricket,Vans Classic Slip-On Checkerboard 'Black/Off White',shoe
 Shoes_RugbyTrunkGlimmer,Vans Premium Old Skool 'Gum Crystal Blue',shoe,uncommon,,Vans Shoes,6,2,2025-04-14T16:35:39Z
 Shoes_RugbyTrunkGolf,Vans Authentic 'Red',shoe,uncommon,,Vans Shoes,6,2,2025-04-14T16:35:39Z
 Shoes_RugbyTrunkJudo,Vans Sk8-Hi 'Navy Blue',shoe,uncommon,,Vans Shoes,6,2,2025-04-14T16:35:39Z
-Shoes_RunnerNova,Mr. Whale Slippies,shoe,uncommon,,,7,5,2026-11-13T00:00:00Z
+Shoes_RunnerNova,Mr. Whale Slippers,shoe,uncommon,,,7,5,2026-11-13T00:00:00Z
 Shoes_RuralPumpTeeth,adidas Campus 00s 'Black',shoe,uncommon,,adidas Shoes,7,2,2026-05-16T00:00:00Z
 Shoes_SaintApplyTask,Converse Chuck 70 'Cracked Egg',shoe,uncommon,,Converse Shoes,7,2,2026-04-01T08:00:00Z
 Shoes_SaltFin,Fishy Flippers,shoe,uncommon,,,6,4,2025-06-20T05:49:58Z
@@ -15222,7 +15254,7 @@ Spray_ShinySear,Frag From Above,spray,epic,,Gold Blooded,7,2,2026-04-01T08:41:08
 Spray_ShinySear2,Patroller's Pick,spray,epic,,Gold Blooded,7,2,2026-04-01T08:41:08Z
 Spray_ShiverFlame,Ready to Raid,spray,uncommon,,Sandstorms and Rainbows,5,3,2024-05-24T08:11:50Z
 Spray_ShiverFlame_Car,Brite & Speedy,spray,uncommon,,Sandstorms and Rainbows,5,3,2024-05-24T08:11:50Z
-Spray_ShoneStays,Widowmaker's Mark,spray,uncommon,,Overwatch,7,5,2026-11-19T14:12:42Z
+Spray_ShoneStays,Widowmaker's Mark,spray,gaminglegends,Gaming Legends Series,Overwatch,7,5,2026-11-19T14:12:42Z
 Spray_Showdown_Co,Coqto Crest,spray,uncommon,,,3,4,2022-10-04T09:01:34Z
 Spray_Showdown_Mae,Maevys Mark,spray,uncommon,,,3,4,2022-10-04T09:01:34Z
 Spray_Showdown_Pi,Painted Pirastack ,spray,uncommon,,,3,4,2022-10-04T09:01:34Z
